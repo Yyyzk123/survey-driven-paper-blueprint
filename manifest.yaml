@@ -1,0 +1,43 @@
+schema_version: "1.0"
+name: survey-driven-paper-blueprint
+display_name: "顶刊开题与骨架蓝图助手 (Survey-Driven Paper Blueprint)"
+version: "2.0.0"
+author: "Yyyzk123"
+license: "MIT"
+language:
+  - zh-CN
+  - en
+compatible_platforms:
+  - Antigravity
+  - Codex
+  - Cursor
+  - Claude Code
+entry_skill: "SKILL.md"
+zero_api_dependency: true
+stages:
+  - id: S1
+    name: "双综述定空白 (Two-Survey Gap Anchoring)"
+  - id: S2
+    name: "定位边界与三大关键词 (Positioning & 3 Core Keywords)"
+  - id: S3
+    name: "双标杆定期刊与骨架 (2 Benchmarks → Target Journal)"
+  - id: S4
+    name: "去重客观 Table I (Deduplicated Objective Table I)"
+  - id: S5
+    name: "有据机制改法拆解 (Evidence-Backed Mechanism Design)"
+  - id: S6
+    name: "全属性仿真与可证伪检验 (Falsifiable Experiment Plan)"
+  - id: S7
+    name: "逐点对齐冻结与发包 (Blueprint Freeze & Handoff)"
+files:
+  workflows:
+    - workflows/seven-stages.md
+  templates:
+    - templates/survey-anchoring.md
+    - templates/benchmark-audit.md
+    - templates/objective-table1.md
+    - templates/falsifiable-exp-plan.md
+  references:
+    - references/research-rules.md
+  examples:
+    - examples/example-walkthrough.md
